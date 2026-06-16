@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for Kalvin Slide game by Sultan Sukses Mandiri. Learn how we handle your data.">
+  <title>Privacy Policy - Kalvin Slide</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --bg-color: #070913;
+      --card-bg: rgba(255, 255, 255, 0.03);
+      --card-border: rgba(255, 255, 255, 0.08);
+      --text-primary: #ffffff;
+      --text-secondary: #94a3b8;
+      --accent-blue: #3b82f6;
+      --accent-cyan: #06b6d4;
+      --accent-glow: rgba(59, 130, 246, 0.15);
+      --font-title: 'Outfit', sans-serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      overflow-x: hidden;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    /* Ambient background glow blobs */
+    .glow-blob {
+      position: absolute;
+      width: 600px;
+      height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--accent-glow) 0%, rgba(7, 9, 19, 0) 70%);
+      z-index: -1;
+      filter: blur(40px);
+      pointer-events: none;
+    }
+
+    .blob-1 {
+      top: -200px;
+      left: -100px;
+    }
+
+    .blob-2 {
+      bottom: -100px;
+      right: -100px;
+      background: radial-gradient(circle, rgba(6, 182, 212, 0.1) 0%, rgba(7, 9, 19, 0) 70%);
+    }
+
+    /* CSS Language Toggle Logic */
+    body.lang-en [lang="id"] { display: none !important; }
+    body.lang-id [lang="en"] { display: none !important; }
+
+    header {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .logo {
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 2px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .brand:hover .logo {
+      transform: scale(1.05) rotate(3deg);
+    }
+
+    .brand-text h1 {
+      font-family: var(--font-title);
+      font-size: 1.5rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #fff 30%, var(--text-secondary) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .brand-text p {
+      font-size: 0.75rem;
+      color: var(--accent-cyan);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-weight: 600;
+    }
+
+    /* Language Switcher Button */
+    .lang-switch-btn {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--text-primary);
+      padding: 0.6rem 1.2rem;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      backdrop-filter: blur(10px);
+    }
+
+    .lang-switch-btn:hover {
+      background: var(--accent-blue);
+      border-color: var(--accent-blue);
+      box-shadow: 0 0 20px rgba(59, 130, 246, 0.4);
+      transform: translateY(-2px);
+    }
+
+    .lang-switch-btn svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem;
+    }
+
+    /* Hero intro */
+    .hero {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+
+    .hero h2 {
+      font-family: var(--font-title);
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 1rem;
+      letter-spacing: -0.5px;
+      background: linear-gradient(135deg, #ffffff 40%, #a5b4fc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    @media(max-width: 768px) {
+      .hero h2 {
+        font-size: 2.25rem;
+      }
+    }
+
+    .hero p {
+      font-size: 1.125rem;
+      color: var(--text-secondary);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Highlight Grid (Key rules) */
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-bottom: 4rem;
+    }
+
+    @media (max-width: 768px) {
+      .highlights-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .highlight-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 2.5rem;
+      backdrop-filter: blur(20px);
+      position: relative;
+      overflow: hidden;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .highlight-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.08) 0%, rgba(6, 182, 212, 0) 100%);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .highlight-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(59, 130, 246, 0.3);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 30px rgba(59, 130, 246, 0.05);
+    }
+
+    .highlight-card:hover::before {
+      opacity: 1;
+    }
+
+    .card-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+      background: rgba(59, 130, 246, 0.1);
+      color: var(--accent-blue);
+      font-size: 1.5rem;
+    }
+
+    .highlight-card:nth-child(2) .card-icon {
+      background: rgba(6, 182, 212, 0.1);
+      color: var(--accent-cyan);
+    }
+
+    .highlight-card h3 {
+      font-family: var(--font-title);
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    .highlight-card p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    /* Core Policy Content */
+    .policy-content {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 3.5rem;
+      backdrop-filter: blur(20px);
+    }
+
+    @media (max-width: 768px) {
+      .policy-content {
+        padding: 2rem 1.5rem;
+      }
+    }
+
+    .policy-section {
+      margin-bottom: 2.5rem;
+    }
+
+    .policy-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-section h4 {
+      font-family: var(--font-title);
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: #fff;
+    }
+
+    .policy-section h4::before {
+      content: '';
+      display: block;
+      width: 4px;
+      height: 18px;
+      background: linear-gradient(to bottom, var(--accent-blue), var(--accent-cyan));
+      border-radius: 2px;
+    }
+
+    .policy-section p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+
+    .policy-section ul {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      padding-left: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .policy-section li {
+      margin-bottom: 0.5rem;
+    }
+
+    /* Info Badge */
+    .alert-badge {
+      background: rgba(59, 130, 246, 0.06);
+      border: 1px solid rgba(59, 130, 246, 0.15);
+      border-radius: 16px;
+      padding: 1.5rem;
+      margin-top: 1.5rem;
+      display: flex;
+      gap: 1rem;
+    }
+
+    .alert-badge svg {
+      width: 24px;
+      height: 24px;
+      color: var(--accent-blue);
+      flex-shrink: 0;
+    }
+
+    .alert-badge div {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .alert-badge strong {
+      color: #fff;
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+
+    footer {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+      text-align: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+    }
+
+    footer p {
+      margin-bottom: 0.5rem;
+    }
+  </style>
+</head>
+<body class="lang-en">
+
+  <div class="glow-blob blob-1"></div>
+  <div class="glow-blob blob-2"></div>
+
+  <header>
+    <div class="brand">
+      <img src="logo.png" alt="Kalvin Slide Logo" class="logo">
+      <div class="brand-text">
+        <h1>Kalvin Slide</h1>
+        <p>Sultan Sukses Mandiri</p>
+      </div>
+    </div>
+    
+    <button class="lang-switch-btn" onclick="toggleLanguage()">
+      <svg viewBox="0 0 24 24">
+        <path d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/>
+      </svg>
+      <span lang="en">ID / EN</span>
+      <span lang="id">EN / ID</span>
+    </button>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h2 lang="en">Privacy Policy</h2>
+      <h2 lang="id">Kebijakan Privasi</h2>
+      <p lang="en">Effective Date: June 16, 2026</p>
+      <p lang="id">Tanggal Berlaku: 16 Juni 2026</p>
+    </div>
+
+    <div class="highlights-grid">
+      <!-- Highlight 1: No data server -->
+      <div class="highlight-card">
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+        </div>
+        <h3 lang="en">Zero Server Data</h3>
+        <h3 lang="id">Tanpa Penyimpanan Server</h3>
+        <p lang="en">We do not store, upload, or share your data. All game states and puzzles remain fully local on your device.</p>
+        <p lang="id">Kami tidak menyimpan, mengunggah, atau membagikan data Anda. Semua status permainan tetap tersimpan secara lokal di perangkat Anda.</p>
+      </div>
+
+      <!-- Highlight 2: Age Rating 13+ -->
+      <div class="highlight-card">
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+        </div>
+        <h3 lang="en">Age Rating 13+</h3>
+        <h3 lang="id">Target Usia 13+</h3>
+        <p lang="en">Our game is designed and intended for users aged 13 and older. We prioritize and respect young players' privacy.</p>
+        <p lang="id">Game kami dirancang dan ditujukan untuk pengguna berusia 13 tahun ke atas. Kami sangat menghargai privasi pemain muda.</p>
+      </div>
+    </div>
+
+    <div class="policy-content">
+      <!-- English Content -->
+      <div lang="en">
+        <div class="policy-section">
+          <h4>Introduction</h4>
+          <p>Welcome to <strong>Kalvin Slide</strong>, a slide puzzle game created by <strong>Sultan Sukses Mandiri</strong>. We are committed to maintaining the privacy and security of our players. This Privacy Policy describes how we handle information in our mobile application.</p>
+        </div>
+
+        <div class="policy-section">
+          <h4>Information Collection and Use</h4>
+          <p>We believe in absolute privacy. Kalvin Slide does not collect any personally identifiable information (PII) or usage analytics. Specifically:</p>
+          <ul>
+            <li><strong>No Personal Info:</strong> We do not ask for or collect names, email addresses, phone numbers, or account details.</li>
+            <li><strong>No Tracking:</strong> We do not track your location, device ID, advertising ID, or any other telemetry data.</li>
+            <li><strong>No Analytics:</strong> We do not use third-party analytics SDKs to monitor your gameplay behavior.</li>
+          </ul>
+        </div>
+
+        <div class="policy-section">
+          <h4>Data Storage and Server Policy</h4>
+          <p>All data generated by the game, including high scores, game progression, and puzzle settings, is stored <strong>locally on your device</strong>.</p>
+          <p>We do not own, operate, or connect the application to any external database or servers. Therefore, it is impossible for your data to be uploaded, leaked, or shared with third parties.</p>
+          
+          <div class="alert-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            <div>
+              <strong>Secure Local Storage</strong>
+              All progress is saved securely using on-device sandboxing. Uninstalling the app will remove all local game progress.
+            </div>
+          </div>
+        </div>
+
+        <div class="policy-section">
+          <h4>Children's Privacy (Age 13+)</h4>
+          <p>Kalvin Slide is designed and intended for players who are <strong>13 years of age or older</strong>.</p>
+          <p>We do not knowingly market to, target, or collect any information from children under 13. If you are a parent or guardian and believe your child under 13 has installed this app, please be assured that we do not collect any personal data from them or any other user. You can simply uninstall the application from the device to wipe all local cache.</p>
+        </div>
+
+        <div class="policy-section">
+          <h4>Third-Party Services</h4>
+          <p>The application is built using the Flutter framework. It does not integrate any third-party advertisement networks, social media logins, or external payment gateways that collect user data.</p>
+        </div>
+
+        <div class="policy-section">
+          <h4>Changes to This Privacy Policy</h4>
+          <p>We may update our Privacy Policy from time to time. Since we do not collect user information, we cannot notify you of changes directly. Any updates will be published on this web page and the effective date will be updated accordingly.</p>
+        </div>
+
+        <div class="policy-section">
+          <h4>Contact Us</h4>
+          <p>If you have any questions or suggestions about this Privacy Policy, do not hesitate to contact us at:</p>
+          <p style="font-weight: 600; color: #fff; margin-top: 0.5rem;">Email: support@sultansukses.com</p>
+        </div>
+      </div>
+
+      <!-- Indonesian Content -->
+      <div lang="id">
+        <div class="policy-section">
+          <h4>Pendahuluan</h4>
+          <p>Selamat datang di <strong>Kalvin Slide</strong>, game teka-teki geser yang dibuat oleh <strong>Sultan Sukses Mandiri</strong>. Kami berkomitmen untuk menjaga privasi dan keamanan para pemain kami. Kebijakan Privasi ini menjelaskan bagaimana kami mengelola informasi dalam aplikasi mobile kami.</p>
+        </div>
+
+        <div class="policy-section">
+          <h4>Pengumpulan dan Penggunaan Informasi</h4>
+          <p>Kami meyakini privasi mutlak. Kalvin Slide tidak mengumpulkan informasi pribadi (PII) atau analitik penggunaan apa pun. Secara khusus:</p>
+          <ul>
+            <li><strong>Tidak Ada Informasi Pribadi:</strong> Kami tidak meminta atau mengumpulkan nama, alamat email, nomor telepon, atau detail akun.</li>
+            <li><strong>Tidak Ada Pelacakan:</strong> Kami tidak melacak lokasi Anda, ID perangkat, ID iklan, atau data telemetri lainnya.</li>
+            <li><strong>Tidak Ada Analitik:</strong> Kami tidak menggunakan SDK analitik pihak ketiga untuk memantau perilaku bermain Anda.</li>
+          </ul>
+        </div>
+
+        <div class="policy-section">
+          <h4>Penyimpanan Data dan Kebijakan Server</h4>
+          <p>Semua data yang dihasilkan oleh game, termasuk skor terbaik, perkembangan game, dan pengaturan teka-teki, disimpan secara **lokal di perangkat Anda**.</p>
+          <p>Kami tidak memiliki, mengoperasikan, atau menghubungkan aplikasi ini ke basis data atau server eksternal mana pun. Oleh karena itu, tidak mungkin data Anda diunggah, bocor, atau dibagikan kepada pihak ketiga.</p>
+          
+          <div class="alert-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            <div>
+              <strong>Penyimpanan Lokal yang Aman</strong>
+              Semua progres disimpan dengan aman menggunakan sandbox di dalam perangkat. Menghapus aplikasi akan menghapus semua progres permainan lokal tersebut secara permanen.
+            </div>
+          </div>
+        </div>
+
+        <div class="policy-section">
+          <h4>Privasi Anak-Anak (Usia 13+)</h4>
+          <p>Kalvin Slide dirancang dan ditujukan untuk pemain yang berusia **13 tahun ke atas**.</p>
+          <p>Kami tidak dengan sengaja memasarkan kepada, menargetkan, atau mengumpulkan informasi apa pun dari anak-anak di bawah 13 tahun. Jika Anda adalah orang tua atau wali dan meyakini bahwa anak Anda yang berusia di bawah 13 tahun telah menginstal aplikasi ini, harap tenang karena kami tidak mengumpulkan data pribadi apa pun dari mereka atau pengguna lainnya. Anda cukup menghapus aplikasi dari perangkat untuk membersihkan semua cache lokal.</p>
+        </div>
+
+        <div class="policy-section">
+          <h4>Layanan Pihak Ketiga</h4>
+          <p>Aplikasi ini dibangun menggunakan framework Flutter. Aplikasi ini tidak mengintegrasikan jaringan iklan pihak ketiga, login media sosial, atau gerbang pembayaran eksternal yang mengumpulkan data pengguna.</p>
+        </div>
+
+        <div class="policy-section">
+          <h4>Perubahan pada Kebijakan Privasi Ini</h4>
+          <p>Kami dapat memperbarui Kebijakan Privasi kami dari waktu ke waktu. Karena kami tidak mengumpulkan informasi pengguna, kami tidak dapat memberi tahu Anda secara langsung tentang perubahan tersebut. Setiap pembaruan akan dipublikasikan di halaman web ini dan tanggal efektif akan diperbarui.</p>
+        </div>
+
+        <div class="policy-section">
+          <h4>Hubungi Kami</h4>
+          <p>Jika Anda memiliki pertanyaan atau saran tentang Kebijakan Privasi ini, jangan ragu untuk menghubungi kami di:</p>
+          <p style="font-weight: 600; color: #fff; margin-top: 0.5rem;">Email: support@sultansukses.com</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sultan Sukses Mandiri. All rights reserved.</p>
+    <p lang="en">Designed for mobile and desktop screens.</p>
+    <p lang="id">Dirancang untuk layar ponsel dan desktop.</p>
+  </footer>
+
+  <script>
+    function toggleLanguage() {
+      const body = document.body;
+      if (body.classList.contains('lang-en')) {
+        body.classList.remove('lang-en');
+        body.classList.add('lang-id');
+        localStorage.setItem('preferred-lang', 'id');
+      } else {
+        body.classList.remove('lang-id');
+        body.classList.add('lang-en');
+        localStorage.setItem('preferred-lang', 'en');
+      }
+    }
+
+    // Load preferred language if saved
+    window.addEventListener('DOMContentLoaded', () => {
+      const savedLang = localStorage.getItem('preferred-lang');
+      if (savedLang === 'id') {
+        document.body.classList.remove('lang-en');
+        document.body.classList.add('lang-id');
+      }
+    });
+  </script>
+</body>
+</html>
